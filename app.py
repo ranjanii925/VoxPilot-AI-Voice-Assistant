@@ -700,7 +700,7 @@ for column, title, status, message in health_items:
 st.divider()
 render_html("""
 <div class="footer">
-    <b>Voice-to-Action Smart Assistant</b><br>
+    <b>VoxPilot – AI Voice Assistant</b><br>
     Built with Python • Streamlit • Ollama • Faster-Whisper • SQLite<br>
     © 2026 | AI-Powered Productivity Platform
 </div>

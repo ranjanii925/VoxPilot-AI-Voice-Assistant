@@ -27,7 +27,7 @@ from streamlit_mic_recorder import mic_recorder
 # ==================================================
 
 st.set_page_config(
-    page_title="Voice-to-Action | Smart Assistant",
+    page_title="VoxPilot – AI Voice Assistant",
     page_icon="",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -325,7 +325,7 @@ with st.sidebar:
 now = current_time()
 
 render_html(f"""
-<div class="main-title">Voice-to-Action Dashboard</div>
+<div class="main-title">VoxPilot – AI Voice Assistant</div>
 <div class="subtitle">
     AI-powered productivity platform · Manage commands, reminders and activity.
 </div>

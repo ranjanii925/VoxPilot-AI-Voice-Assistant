@@ -296,7 +296,7 @@ with st.sidebar:
     <div style="padding:8px 0 18px 0;">
         <div style="font-size:2.2rem;"></div>
         <div style="font-size:1.25rem;font-weight:800;color:#FFFFFF;">
-            Voice-to-Action
+           Smart productivity assistant
         </div>
         <div style="font-size:.85rem;color:#CBD5E1;">
             Smart productivity assistant
